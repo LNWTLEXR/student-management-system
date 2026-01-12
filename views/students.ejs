@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Students</title></head>
+<body>
+<h1>Students</h1>
+<ul>
+<% students.forEach(s => { %>
+<li><%= s.name %> - <%= s.major %> (id: <%= s.id %>)</li>
+<% }) %>
+</ul>
+</body>
+</html>
